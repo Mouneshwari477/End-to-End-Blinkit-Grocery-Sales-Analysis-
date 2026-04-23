@@ -29,22 +29,28 @@ Here are the key insights and metrics we aimed to extract:
 Objective: Analyze how fat content (Low Fat, Regular) affects total revenue
 KPIs: Total Sales, Average Sales, Number of Items, Average Rating
 Chart: Donut Chart (Power BI)
+
 🔸 2. Total Sales by Item Type
 Objective: Identify which product categories contribute most to revenue
 KPIs: Same as above
 Chart: Bar Chart
+
 🔸 3. Fat Content Sales across Outlets
 Objective: Compare total sales across different outlet types segmented by fat content
 Chart: Stacked Column Chart
+
 🔸 4. Total Sales by Outlet Establishment Year
 Objective: Explore how the outlet age impacts performance
 Chart: Line Chart
+
 🔸 5. Sales by Outlet Size
 Objective: Determine which outlet sizes generate the most revenue
 Chart: Donut / Pie Chart
+
 🔸 6. Sales by Outlet Location
 Objective: Discover the geographic distribution of Blinkit’s revenue
 Chart: Funnel Map
+
 🔸 7. All KPIs by Outlet Type
 Objective: Compare all KPIs (Sales, Ratings, etc.) across outlet types
 Chart: Matrix Card
